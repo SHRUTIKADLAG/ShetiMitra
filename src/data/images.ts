@@ -1,0 +1,34 @@
+export const images = {
+  heroFarmers:
+    'https://images.pexels.com/photos/11070641/pexels-photo-11070641.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  ploughing:
+    'https://images.pexels.com/photos/35184089/pexels-photo-35184089.jpeg?auto=compress&cs=tinysrgb&w=940',
+  womenHarvest:
+    'https://images.pexels.com/photos/2382904/pexels-photo-2382904.jpeg?auto=compress&cs=tinysrgb&w=940',
+  tractor:
+    'https://images.pexels.com/photos/41098874/pexels-photo-41098874.jpeg?auto=compress&cs=tinysrgb&w=940',
+  cultivating:
+    'https://images.pexels.com/photos/36042030/pexels-photo-36042030.jpeg?auto=compress&cs=tinysrgb&w=940',
+  grapes:
+    'https://images.pexels.com/photos/8571713/pexels-photo-8571713.jpeg?auto=compress&cs=tinysrgb&w=940',
+  onions:
+    'https://images.pexels.com/photos/10899600/pexels-photo-10899600.jpeg?auto=compress&cs=tinysrgb&w=940',
+  sugarcane:
+    'https://images.pexels.com/photos/9622985/pexels-photo-9622985.jpeg?auto=compress&cs=tinysrgb&w=940',
+  soybean:
+    'https://images.pexels.com/photos/38740391/pexels-photo-38740391.jpeg?auto=compress&cs=tinysrgb&w=940',
+  drip:
+    'https://images.pexels.com/photos/10606633/pexels-photo-10606633.jpeg?auto=compress&cs=tinysrgb&w=940',
+  sprinkler:
+    'https://images.pexels.com/photos/34182297/pexels-photo-34182297.jpeg?auto=compress&cs=tinysrgb&w=940',
+  soilTest:
+    'https://images.pexels.com/photos/11465778/pexels-photo-11465778.jpeg?auto=compress&cs=tinysrgb&w=940',
+  cropInspect:
+    'https://images.pexels.com/photos/16678079/pexels-photo-16678079.jpeg?auto=compress&cs=tinysrgb&w=940',
+  mandi:
+    'https://images.pexels.com/photos/6476469/pexels-photo-6476469.jpeg?auto=compress&cs=tinysrgb&w=940',
+  mandiVendor:
+    'https://images.pexels.com/photos/10862305/pexels-photo-10862305.jpeg?auto=compress&cs=tinysrgb&w=940',
+  wheat:
+    'https://images.pexels.com/photos/36908281/pexels-photo-36908281.jpeg?auto=compress&cs=tinysrgb&w=940',
+} as const;
